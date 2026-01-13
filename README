@@ -1,0 +1,45 @@
+button-webpack-demo/
+├── package.json
+├── tsconfig.json
+├── webpack.config.ts
+├── index.html
+├── postcss.config.js
+├── tailwind.config.js
+├── .eslintrc.js
+├── .prettierrc
+├── src/
+│   ├── main.tsx
+│   ├── App.tsx
+│   ├── App.css
+│   ├── index.css
+│   ├── components/
+│   │   ├── Button/
+│   │   │   ├── Button.tsx
+│   │   │   ├── Button.module.css
+│   │   │   ├── types.ts
+│   │   │   └── index.ts
+│   │   └── index.ts
+│   ├── pages/
+│   │   └── ButtonDemo.tsx
+│   ├── utils/
+│   │   └── constants.ts
+│   └── types/
+│       └── global.d.ts
+├── public/
+│   └── favicon.ico
+└── assets/
+    └── README.md
+
+
+
+源代码 (.tsx/.ts) 
+    ↓ (ts-loader 读取 tsconfig.json)
+TypeScript 编译检查
+    ↓ (webpack 处理)
+模块依赖分析
+    ↓ (各种 loader)
+资源处理 (CSS, 图片等)
+    ↓ (plugins)
+优化和打包
+    ↓
+输出 Bundle

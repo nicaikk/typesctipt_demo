@@ -1,0 +1,65 @@
+export const BUTTON_VARIANTS = [
+  'primary',
+  'secondary',
+  'success',
+  'danger',
+  'warning',
+  'info',
+  'light',
+  'dark',
+  'link',
+  'outline-primary',
+  'outline-secondary',
+  'outline-success',
+  'outline-danger',
+  'outline-warning',
+  'outline-info'
+] as const
+
+export const BUTTON_SIZES = ['xs', 'sm', 'md', 'lg', 'xl'] as const
+
+export const BUTTON_SHAPES = ['rectangle', 'rounded', 'pill', 'circle'] as const
+
+export const BUTTON_ICON_POSITIONS = ['left', 'right', 'only'] as const
+
+export const ICONS = {
+  SAVE: '💾',
+  UPLOAD: '📤',
+  SEARCH: '🔍',
+  HEART: '❤️',
+  STAR: '⭐',
+  SETTINGS: '⚙️',
+  PHONE: '📱',
+  ROCKET: '🚀',
+  ALERT: '🚨',
+  CHECK: '✅',
+  TRASH: '🗑️',
+  EDIT: '✏️',
+  PLUS: '➕',
+  MINUS: '➖',
+  CLOSE: '✖️',
+  MENU: '☰',
+  HOME: '🏠',
+  USER: '👤',
+  LOCK: '🔒',
+  UNLOCK: '🔓',
+  EYE: '👁️',
+  EYE_OFF: '👁️‍🗨️',
+  DOWNLOAD: '📥',
+  SHARE: '📤',
+  COPY: '📋',
+  LINK: '🔗',
+  CALENDAR: '📅',
+  TIME: '⏰',
+  BELL: '🔔',
+  FILTER: '🔍',
+  SORT: '↕️',
+  ZOOM_IN: '➕',
+  ZOOM_OUT: '➖',
+  REFRESH: '🔄',
+  PLAY: '▶️',
+  PAUSE: '⏸️',
+  STOP: '⏹️',
+  NEXT: '⏭️',
+  PREVIOUS: '⏮️',
+} as const
